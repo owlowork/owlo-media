@@ -115,8 +115,14 @@
    ],
    "caption_ig": "Списания и перемещения — тоже вручную? ✍️\n\nВ пакете Pro Owlo готовит в iiko не только накладные, но и списания и перемещения. Бухгалтер проверяет и подтверждает.\n\nНакладные в iiko — быстро и точно.\nPro — 34 000 ֏ в месяц · первые 10 дней — бесплатно · работает с iiko\n\n👉 owlo.work/?utm_source=instagram&utm_medium=reel\n#owlo #iiko #накладные #ресторан",
    "caption_fb": "Списания и перемещения — тоже вручную? ✍️\n\nВ пакете Pro Owlo готовит в iiko не только накладные, но и списания и перемещения. Бухгалтер проверяет и подтверждает.\n\nНакладные в iiko — быстро и точно.\nPro — 34 000 ֏ в месяц · первые 10 дней — бесплатно · работает с iiko\n\n👉 owlo.work/?utm_source=facebook&utm_medium=reel\n#owlo #iiko #накладные #ресторан",
-   "status": "approved",
-   "qc": "Run A 28.11: real app screens (demo segments, RU-only patches), hook 1.6 s, end card, prices/10 days checked"
+   "status": "failed",
+   "qc": "Run A 28.11: real app screens (demo segments, RU-only patches), hook 1.6 s, end card, prices/10 days checked",
+   "error": "Instagram: Windsor create_video_post timed out after 180s (03.12 19:05), outcome unknown — not retried; check IG app before re-posting. Facebook published OK.",
+   "ig_status": "unknown_timeout",
+   "fb_status": "published",
+   "fb_post_id": "1446177121912626_122116077363542081",
+   "fb_video_id": "1165514325982609",
+   "published_at": "2026-12-03T19:05:00+04:00"
   },
   {
    "id": "w50-li-yearly",
