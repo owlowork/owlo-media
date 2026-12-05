@@ -67,7 +67,11 @@
    "caption_ig": "Start, Pro или Business — какой пакет Owlo вам подходит? 📌\n\nStart — 23 000 ֏ в месяц: Owlo заполняет накладную в iiko (товары, количество, цены), отмечает дубли и неверные строки, собирает список подорожавших товаров. До 300 документов.\nPro — 34 000 ֏: всё из Start + подробная сводка цен (поставщик, %, сумма) + списания и перемещения.\nBusiness — 59 000 ֏: всё из Pro + сверка месяца с налоговым списком и корректировочные накладные.\n\nБольше документов (Pro и Business): до 600 — +20 000 ֏, до 800 — +30 000 ֏. Доп. ресторан — +10 000 ֏.\nОплата за год — 12 месяцев по цене 10.\nПервые 10 дней — бесплатно, подключение бесплатно. Цены окончательные, НДС не взимается. Работает с iiko.\n\n👉 owlo.work/?utm_source=instagram\n#owlo #iiko #накладные #ресторан",
    "caption_fb": "Start, Pro или Business — какой пакет Owlo вам подходит? 📌\n\nStart — 23 000 ֏ в месяц: Owlo заполняет накладную в iiko (товары, количество, цены), отмечает дубли и неверные строки, собирает список подорожавших товаров. До 300 документов.\nPro — 34 000 ֏: всё из Start + подробная сводка цен (поставщик, %, сумма) + списания и перемещения.\nBusiness — 59 000 ֏: всё из Pro + сверка месяца с налоговым списком и корректировочные накладные.\n\nБольше документов (Pro и Business): до 600 — +20 000 ֏, до 800 — +30 000 ֏. Доп. ресторан — +10 000 ֏.\nОплата за год — 12 месяцев по цене 10.\nПервые 10 дней — бесплатно, подключение бесплатно. Цены окончательные, НДС не взимается. Работает с iiko.\n\n👉 owlo.work/?utm_source=facebook\n#owlo #iiko #накладные #ресторан",
    "fb_note": "Facebook: all slides as a multi-photo post if supported, else slide 1 only",
-   "status": "approved"
+   "status": "published",
+   "media_id": "18001103034033876",
+   "fb_post_id": "1446177121912626_122115147531542081",
+   "published_at": "2026-12-01T11:05+04:00",
+   "note_runA": "Run A 05.12: found live on IG + FB via Windsor; queue status was not updated"
   },
   {
    "id": "w50-owl-dubl",
@@ -118,11 +122,12 @@
    "status": "failed",
    "qc": "Run A 28.11: real app screens (demo segments, RU-only patches), hook 1.6 s, end card, prices/10 days checked",
    "error": "Instagram: Windsor create_video_post timed out after 180s (03.12 19:05), outcome unknown — not retried; check IG app before re-posting. Facebook published OK.",
-   "ig_status": "unknown_timeout",
+   "ig_status": "not_published",
    "fb_status": "published",
    "fb_post_id": "1446177121912626_122116077363542081",
    "fb_video_id": "1165514325982609",
-   "published_at": "2026-12-03T19:05:00+04:00"
+   "published_at": "2026-12-03T19:05:00+04:00",
+   "note_runA": "Run A 05.12: Windsor shows no IG media for 03.12 → IG did not publish. Not re-queued (FB done)."
   },
   {
    "id": "w50-li-yearly",
@@ -225,13 +230,15 @@
    "cover": "w50-r2-formats-cover.jpg",
    "platforms": [
     "instagram",
-    "facebook"
+    "facebook",
+    "telegram"
    ],
    "caption_ig": "Декабрь. Новая стопка накладных. 📚\n\nФото, PDF или Excel от поставщика — Owlo заполняет накладную в iiko: товары, количество, цены. Каждая строка проверена. Бухгалтер только проверяет и подтверждает.\n\nНакладные в iiko — быстро и точно.\nStart — 23 000 ֏ в месяц · первые 10 дней — бесплатно · работает с iiko\n\n👉 owlo.work/?utm_source=instagram&utm_medium=reel\n#owlo #iiko #накладные #ресторан",
    "caption_fb": "Декабрь. Новая стопка накладных. 📚\n\nФото, PDF или Excel от поставщика — Owlo заполняет накладную в iiko: товары, количество, цены. Каждая строка проверена. Бухгалтер только проверяет и подтверждает.\n\nНакладные в iiko — быстро и точно.\nStart — 23 000 ֏ в месяц · первые 10 дней — бесплатно · работает с iiko\n\n👉 owlo.work/?utm_source=facebook&utm_medium=reel\n#owlo #iiko #накладные #ресторан",
    "status": "approved",
    "qc": "Run A 28.11: real app screens (demo segments, RU-only patches), hook 1.6 s, end card, prices/10 days checked",
-   "note": "Arsen 30.11: moved from Tue 01.12 to Sun 06.12 (owl video takes Tue 19:00)."
+   "note": "Arsen 30.11: moved from Tue 01.12 to Sun 06.12 (owl video takes Tue 19:00). Run A 05.12: Sunday → also Telegram (caption_tg).",
+   "caption_tg": "Декабрь. Новая стопка накладных. 📚\n\nФото, PDF или Excel от поставщика — Owlo заполняет накладную в iiko: товары, количество, цены. Каждая строка проверена. Бухгалтер только проверяет и подтверждает.\n\nНакладные в iiko — быстро и точно.\nStart — 23 000 ֏ в месяц · первые 10 дней — бесплатно · работает с iiko\n\n👉 owlo.work/?utm_source=telegram&utm_medium=reel"
   }
  ]
 }
