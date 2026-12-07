@@ -35,8 +35,14 @@
    ],
    "caption_ig": "«Мука в/с» в накладной — «Мука пшеничная» в iiko. 🤔\nУ каждого поставщика свои названия. И каждый раз нужный товар в iiko ищут вручную.\n\nOwlo заполняет накладную в iiko: к каждой строке подбирает товар из вашего справочника, ставит количество и цены. Что стоит проверить — отмечено оранжевым. Бухгалтер только проверяет и подтверждает.\n\nНакладные в iiko — быстро и точно.\nStart — 23 000 ֏ в месяц · первые 10 дней — бесплатно · работает с iiko\n\n👉 owlo.work/?utm_source=instagram&utm_medium=reel\n#owlo #iiko #накладные #ресторан",
    "caption_fb": "«Мука в/с» в накладной — «Мука пшеничная» в iiko. 🤔\nУ каждого поставщика свои названия. И каждый раз нужный товар в iiko ищут вручную.\n\nOwlo заполняет накладную в iiko: к каждой строке подбирает товар из вашего справочника, ставит количество и цены. Что стоит проверить — отмечено оранжевым. Бухгалтер только проверяет и подтверждает.\n\nНакладные в iiko — быстро и точно.\nStart — 23 000 ֏ в месяц · первые 10 дней — бесплатно · работает с iiko\n\n👉 owlo.work/?utm_source=facebook&utm_medium=reel\n#owlo #iiko #накладные #ресторан",
-   "status": "approved",
-   "qc": "Run A 05.12: real app screens (demo 19.5–29.3 s, RU-only patches, scroll cut), hook ≤2 s over app, end card; prices/10 days/utm/language checked; frames viewed"
+   "status": "failed",
+   "qc": "Run A 05.12: real app screens (demo 19.5–29.3 s, RU-only patches, scroll cut), hook ≤2 s over app, end card; prices/10 days/utm/language checked; frames viewed",
+   "error": "Instagram: Windsor create_video_post timed out after 180s (07.12 19:04), outcome unknown — not retried; Windsor showed no new IG media at 19:10. Check IG app before re-posting. Facebook published OK.",
+   "ig_status": "not_published",
+   "fb_status": "published",
+   "fb_post_id": "1446177121912626_122117455809542081",
+   "fb_video_id": "2278746442696035",
+   "published_at": "2026-12-07T19:04:00+04:00"
   },
   {
    "id": "w51-c1-how",
