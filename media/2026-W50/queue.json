@@ -153,8 +153,10 @@
     "linkedin"
    ],
    "caption_li": "What does one wrong line cost?\n\nExample: beef, 1.5 kg at 4,200 AMD. Typed in as 15 kg — and 6,300 AMD becomes 63,000 AMD in iiko. Stock and food cost are now wrong, and nobody notices until month-end.\n\nOwlo checks every invoice line and flags what's worth a look in orange — before your accountant posts the document.\n\nStart — 23,000 AMD per month. Final prices, no VAT charged.\nFirst 10 days free · works with iiko\n👉 owlo.work/?utm_source=linkedin\n#restaurants #iiko #foodcost #hospitality",
-   "status": "approved",
-   "qc": "Run A 05.12: image viewed; EN only; prices checked"
+   "status": "published",
+   "qc": "Run A 05.12: image viewed; EN only; prices checked",
+   "li_post_id": "urn:li:share:7537049528298930178",
+   "published_at": "2026-12-11T11:04:03+04:00"
   },
   {
    "id": "w51-r5-cost",
