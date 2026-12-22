@@ -99,7 +99,11 @@
    ],
    "caption_ig": "Зелёный или оранжевый? Как читать накладную в Owlo. 🟢🟠\nOwlo заполняет строки в iiko: товар, количество, цена.\nЗелёный — строка проверена.\nОранжевый — посмотрите строку.\nПоследнее слово — за бухгалтером: проверяет и подтверждает.\n\nНакладные в iiko — быстро и точно.\nStart — 23 000 ֏ в месяц · первые 10 дней — бесплатно · работает с iiko\n\n👉 owlo.work/?utm_source=instagram&utm_medium=reel\n#owlo #iiko #накладные #ресторан",
    "caption_fb": "Зелёный или оранжевый? Как читать накладную в Owlo. 🟢🟠\nOwlo заполняет строки в iiko: товар, количество, цена.\nЗелёный — строка проверена.\nОранжевый — посмотрите строку.\nПоследнее слово — за бухгалтером: проверяет и подтверждает.\n\nНакладные в iiko — быстро и точно.\nStart — 23 000 ֏ в месяц · первые 10 дней — бесплатно · работает с iiko\n\n👉 owlo.work/?utm_source=facebook&utm_medium=reel\n#owlo #iiko #накладные #ресторан",
-   "status": "approved",
+   "status": "published",
+   "media_id": "18143190094651125",
+   "fb_post_id": "1446177121912626_122122123323542081",
+   "fb_video_id": "1863411424866160",
+   "published_at": "2026-12-22T19:15:16+04:00",
    "qc": "Run A 19.12: real app screens from owlo-demo-ru (RU-only patches: green bar, «Проверьте строку», toast «Черновик в iiko», sub-lines; price slide 54–59 s not used), hook 1.8 s, end card; prices/10 days/no VAT/utm/language checked; frames viewed"
   },
   {
