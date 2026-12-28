@@ -34,7 +34,9 @@
     "linkedin"
    ],
    "caption_li": "Kilograms, pieces or packs? Unit errors are the quietest way to break food cost.\n\n1. Packs entered as pieces: five boxes of \"Juice 1 l × 12\" are 60 litres, not 5 items.\n2. Grams vs kilograms: 2,500 kg of cheese instead of 2.5 kg.\n3. Weight with the packaging: iiko needs the net weight from the receiving scale.\n4. Pack price as unit price: 900 AMD for 10 eggs is 90 AMD per egg.\n5. New pack size: the supplier's bag went from 25 kg to 10 kg, but iiko still has the old one.\n\nOwlo fills in the supplier invoice in iiko: items, quantities, prices. Lines worth a second look are flagged in orange. Your accountant checks and confirms.\n\nInvoices in iiko — fast and accurate.\nStart — 23,000 AMD per month · first 10 days free · works with iiko\n👉 owlo.work/?utm_source=linkedin\n#restaurants #iiko #foodcost #hospitality",
-   "status": "approved",
+   "status": "published",
+   "li_post_id": "urn:li:share:7543210171448332288",
+   "published_at": "2026-12-28T11:04:18+04:00",
    "qc": "Run A 26.12: image viewed; EN only; prices checked; no iiko logo/partner/client name"
   },
   {
