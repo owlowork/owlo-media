@@ -51,7 +51,11 @@
    ],
    "caption_ig": "Фото — у кладовщика. PDF — у бухгалтера. А накладная одна. 🔁\nOwlo видит, что документ уже загружен, и отмечает дубль.\nВ iiko накладная попадает один раз: товары, количество, цены.\nБухгалтер проверяет и подтверждает.\n\nНакладные в iiko — быстро и точно.\nStart — 23 000 ֏ в месяц · первые 10 дней — бесплатно · работает с iiko\n\n👉 owlo.work/?utm_source=instagram&utm_medium=reel\n#owlo #iiko #накладные #ресторан",
    "caption_fb": "Фото — у кладовщика. PDF — у бухгалтера. А накладная одна. 🔁\nOwlo видит, что документ уже загружен, и отмечает дубль.\nВ iiko накладная попадает один раз: товары, количество, цены.\nБухгалтер проверяет и подтверждает.\n\nНакладные в iiko — быстро и точно.\nStart — 23 000 ֏ в месяц · первые 10 дней — бесплатно · работает с iiko\n\n👉 owlo.work/?utm_source=facebook&utm_medium=reel\n#owlo #iiko #накладные #ресторан",
-   "status": "approved",
+   "status": "published",
+   "media_id": "18041627756889020",
+   "fb_post_id": "1446177121912626_122123582439542081",
+   "fb_video_id": "2676189379569029",
+   "published_at": "2026-12-28T19:06:14+04:00",
    "qc": "Run A 26.12: real app screens from owlo-demo-ru (RU-only patches: green bar, «Проверьте строку», toast «Черновик в iiko», hy/en sub-lines covered; price slide 54–59 s not used), hook 1.8 s, end card; prices/10 days/no VAT/utm/language checked; frames viewed"
   },
   {
