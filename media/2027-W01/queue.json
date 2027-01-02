@@ -1,0 +1,203 @@
+{
+  "week": "2027-W01 (03.01–09.01.2027, Run A 02.01)",
+  "lang": "IG/FB/TG RU · LinkedIn EN",
+  "note": "No-approval mode. Reels IG+FB 19:00 daily (TG Sun 03.01 + Sat 09.01); carousels Tue+Sat 11:00 IG+FB; LinkedIn Mon/Wed/Fri 11:00. No Threads.",
+  "items": [
+    {
+      "id": "w55-r1-first",
+      "type": "reel",
+      "slot": "2027-01-03T19:00+04:00",
+      "file": "w55-r1-first.mp4",
+      "cover": "w55-r1-first-cover.jpg",
+      "platforms": [
+        "instagram",
+        "facebook",
+        "telegram"
+      ],
+      "caption_ig": "3 января. Первая поставка 2027 года — сразу в iiko. 📦\n1. Сфотографируйте накладную — или загрузите PDF или Excel.\n2. Owlo заполняет накладную в iiko: товары, количество, цены.\n3. Сомнительные строки — оранжевым. Бухгалтер проверяет и подтверждает.\n\nНакладные в iiko — быстро и точно.\nStart — 23 000 ֏ в месяц · первые 10 дней — бесплатно · работает с iiko\n\n👉 owlo.work/?utm_source=instagram&utm_medium=reel\n#owlo #iiko #накладные #ресторан",
+      "caption_fb": "3 января. Первая поставка 2027 года — сразу в iiko. 📦\n1. Сфотографируйте накладную — или загрузите PDF или Excel.\n2. Owlo заполняет накладную в iiko: товары, количество, цены.\n3. Сомнительные строки — оранжевым. Бухгалтер проверяет и подтверждает.\n\nНакладные в iiko — быстро и точно.\nStart — 23 000 ֏ в месяц · первые 10 дней — бесплатно · работает с iiko\n\n👉 owlo.work/?utm_source=facebook&utm_medium=reel\n#owlo #iiko #накладные #ресторан",
+      "status": "approved",
+      "qc": "Run A 02.01: real app screens from owlo-demo-ru (RU-only patches by template match: green bar, «Проверьте строку», toast «Черновик в iiko», upload sub-line, dupe/write-off/correcting sub-lines, «Ноябрь»→«Декабрь», «пример»; price slide 53–62 s not used), hook 1.8 s, end card; prices/10 days/no VAT/utm/language checked; frames viewed",
+      "caption_tg": "3 января. Первая поставка 2027 года — сразу в iiko. 📦\n1. Сфотографируйте накладную — или загрузите PDF или Excel.\n2. Owlo заполняет накладную в iiko: товары, количество, цены.\n3. Сомнительные строки — оранжевым. Бухгалтер проверяет и подтверждает.\n\nНакладные в iiko — быстро и точно.\nStart — 23 000 ֏ в месяц · первые 10 дней — бесплатно · работает с iiko\n\n👉 owlo.work/?utm_source=telegram&utm_medium=reel"
+    },
+    {
+      "id": "w55-li-dearer",
+      "type": "image",
+      "slot": "2027-01-04T11:00+04:00",
+      "file": "w55-li-dearer-en.jpg",
+      "file_li": "w55-li-dearer-en.jpg",
+      "platforms": [
+        "linkedin"
+      ],
+      "caption_li": "December is closed. Which prices went up?\n\nSupplier prices often change around the new year. If a new price reaches iiko and nobody compares it with the last delivery, food cost and margins quietly drift.\n\nWith Owlo, prices go into iiko straight from the supplier invoice.\n• Start: a simple list of products that got dearer this month.\n• Pro: a detailed price-change summary — supplier, old price → new price, %.\n\nYour accountant checks and confirms every invoice.\n\nInvoices in iiko — fast and accurate.\nPro — 34,000 AMD per month · first 10 days free · works with iiko\n👉 owlo.work/?utm_source=linkedin\n#restaurants #iiko #accounting #hospitality",
+      "status": "approved",
+      "qc": "Run A 02.01: image viewed; EN only; prices checked; no iiko logo/partner/client name"
+    },
+    {
+      "id": "w55-r2-return",
+      "type": "reel",
+      "slot": "2027-01-04T19:00+04:00",
+      "file": "w55-r2-return.mp4",
+      "cover": "w55-r2-return-cover.jpg",
+      "platforms": [
+        "instagram",
+        "facebook"
+      ],
+      "caption_ig": "Бухгалтер вернулся с каникул — а накладные уже заполнены. ☕\nКладовщик загружает накладные сразу: фото, PDF или Excel.\nOwlo заполняет каждую в iiko: товары, количество, цены.\nБухгалтеру остаётся проверить оранжевые строки и подтвердить.\n\nНакладные в iiko — быстро и точно.\nStart — 23 000 ֏ в месяц · первые 10 дней — бесплатно · работает с iiko\n\n👉 owlo.work/?utm_source=instagram&utm_medium=reel\n#owlo #iiko #накладные #ресторан",
+      "caption_fb": "Бухгалтер вернулся с каникул — а накладные уже заполнены. ☕\nКладовщик загружает накладные сразу: фото, PDF или Excel.\nOwlo заполняет каждую в iiko: товары, количество, цены.\nБухгалтеру остаётся проверить оранжевые строки и подтвердить.\n\nНакладные в iiko — быстро и точно.\nStart — 23 000 ֏ в месяц · первые 10 дней — бесплатно · работает с iiko\n\n👉 owlo.work/?utm_source=facebook&utm_medium=reel\n#owlo #iiko #накладные #ресторан",
+      "status": "approved",
+      "qc": "Run A 02.01: real app screens from owlo-demo-ru (RU-only patches by template match: green bar, «Проверьте строку», toast «Черновик в iiko», upload sub-line, dupe/write-off/correcting sub-lines, «Ноябрь»→«Декабрь», «пример»; price slide 53–62 s not used), hook 1.8 s, end card; prices/10 days/no VAT/utm/language checked; frames viewed"
+    },
+    {
+      "id": "w55-c1-prices",
+      "type": "carousel",
+      "slot": "2027-01-05T11:00+04:00",
+      "file": "w55-c1-prices-1.jpg",
+      "files": [
+        "w55-c1-prices-1.jpg",
+        "w55-c1-prices-2.jpg",
+        "w55-c1-prices-3.jpg",
+        "w55-c1-prices-4.jpg",
+        "w55-c1-prices-5.jpg",
+        "w55-c1-prices-6.jpg",
+        "w55-c1-prices-7.jpg"
+      ],
+      "platforms": [
+        "instagram",
+        "facebook"
+      ],
+      "caption_ig": "Поставщик поднял цены: 5 шагов для ресторана 📌 Сохраните.\n\n1. Сверьте с прошлой поставкой: каждую строку — с прошлой ценой.\n2. Найдите, что подорожало: рост на 5–7% не виден в общей сумме накладной.\n3. Пересчитайте техкарты: фудкост блюда не должен считаться по старой цене.\n4. Поговорите с поставщиком: попросите новый прайс заранее и сравните.\n5. Проверьте меню: раз в месяц — цены меню против себестоимости.\n\nOwlo ставит в iiko цены из накладной. В Start — список подорожавших товаров, в Pro — подробная сводка: поставщик, было → стало, %. Бухгалтер проверяет и подтверждает.\n\nНакладные в iiko — быстро и точно.\nPro — 34 000 ֏ в месяц · первые 10 дней — бесплатно · работает с iiko\n\n👉 owlo.work/?utm_source=instagram\n#owlo #iiko #накладные #ресторан",
+      "caption_fb": "Поставщик поднял цены: 5 шагов для ресторана 📌 Сохраните.\n\n1. Сверьте с прошлой поставкой: каждую строку — с прошлой ценой.\n2. Найдите, что подорожало: рост на 5–7% не виден в общей сумме накладной.\n3. Пересчитайте техкарты: фудкост блюда не должен считаться по старой цене.\n4. Поговорите с поставщиком: попросите новый прайс заранее и сравните.\n5. Проверьте меню: раз в месяц — цены меню против себестоимости.\n\nOwlo ставит в iiko цены из накладной. В Start — список подорожавших товаров, в Pro — подробная сводка: поставщик, было → стало, %. Бухгалтер проверяет и подтверждает.\n\nНакладные в iiko — быстро и точно.\nPro — 34 000 ֏ в месяц · первые 10 дней — бесплатно · работает с iiko\n\n👉 owlo.work/?utm_source=facebook\n#owlo #iiko #накладные #ресторан",
+      "fb_note": "Facebook: all slides as a multi-photo post",
+      "status": "approved",
+      "qc": "Run A 02.01: slides viewed; RU only; prices/no-VAT/10 days/utm checked; no iiko logo/partner/client name"
+    },
+    {
+      "id": "w55-r3-dearer",
+      "type": "reel",
+      "slot": "2027-01-05T19:00+04:00",
+      "file": "w55-r3-dearer.mp4",
+      "cover": "w55-r3-dearer-cover.jpg",
+      "platforms": [
+        "instagram",
+        "facebook"
+      ],
+      "caption_ig": "Масло: было 4 850 ֏, стало 5 200 ֏. Вы заметили? 📈\nOwlo ставит в iiko цены прямо из накладной.\nВ пакете Pro — подробная сводка за месяц: поставщик, было → стало, %.\nВ Start — простой список товаров, которые подорожали.\nБухгалтер проверяет и подтверждает.\n\nНакладные в iiko — быстро и точно.\nPro — 34 000 ֏ в месяц · первые 10 дней — бесплатно · работает с iiko\n\n👉 owlo.work/?utm_source=instagram&utm_medium=reel\n#owlo #iiko #накладные #ресторан",
+      "caption_fb": "Масло: было 4 850 ֏, стало 5 200 ֏. Вы заметили? 📈\nOwlo ставит в iiko цены прямо из накладной.\nВ пакете Pro — подробная сводка за месяц: поставщик, было → стало, %.\nВ Start — простой список товаров, которые подорожали.\nБухгалтер проверяет и подтверждает.\n\nНакладные в iiko — быстро и точно.\nPro — 34 000 ֏ в месяц · первые 10 дней — бесплатно · работает с iiko\n\n👉 owlo.work/?utm_source=facebook&utm_medium=reel\n#owlo #iiko #накладные #ресторан",
+      "status": "approved",
+      "qc": "Run A 02.01: real app screens from owlo-demo-ru (RU-only patches by template match: green bar, «Проверьте строку», toast «Черновик в iiko», upload sub-line, dupe/write-off/correcting sub-lines, «Ноябрь»→«Декабрь», «пример»; price slide 53–62 s not used), hook 1.8 s, end card; prices/10 days/no VAT/utm/language checked; frames viewed"
+    },
+    {
+      "id": "w55-li-holidays",
+      "type": "image",
+      "slot": "2027-01-06T11:00+04:00",
+      "file": "w55-li-holidays-en.jpg",
+      "file_li": "w55-li-holidays-en.jpg",
+      "platforms": [
+        "linkedin"
+      ],
+      "caption_li": "After the holidays, nobody should be typing supplier invoices line by line.\n\n1. Storekeeper sends a photo, PDF or Excel from the supplier.\n2. Owlo fills in the invoice in iiko: items, quantities, prices.\n3. Doubtful lines are flagged in orange.\n4. The accountant checks and confirms.\n\nThe accountant's job becomes control, not typing.\n\nFrom paper to control. Invoices in iiko — fast and accurate.\nStart — 23,000 AMD per month · first 10 days free · works with iiko\n👉 owlo.work/?utm_source=linkedin\n#restaurants #iiko #accounting #hospitality",
+      "status": "approved",
+      "qc": "Run A 02.01: image viewed; EN only; prices checked; no iiko logo/partner/client name"
+    },
+    {
+      "id": "w55-r4-holiday",
+      "type": "reel",
+      "slot": "2027-01-06T19:00+04:00",
+      "file": "w55-r4-holiday.mp4",
+      "cover": "w55-r4-holiday-cover.jpg",
+      "platforms": [
+        "instagram",
+        "facebook"
+      ],
+      "caption_ig": "6 января — праздник. А поставщик всё равно привёз товар. 🎄\nКладовщик фотографирует накладную.\nOwlo заполняет её в iiko: товары, количество, цены.\nБухгалтер проверяет и подтверждает, когда будет на месте.\n\nНакладные в iiko — быстро и точно.\nStart — 23 000 ֏ в месяц · первые 10 дней — бесплатно · работает с iiko\n\n👉 owlo.work/?utm_source=instagram&utm_medium=reel\n#owlo #iiko #накладные #ресторан",
+      "caption_fb": "6 января — праздник. А поставщик всё равно привёз товар. 🎄\nКладовщик фотографирует накладную.\nOwlo заполняет её в iiko: товары, количество, цены.\nБухгалтер проверяет и подтверждает, когда будет на месте.\n\nНакладные в iiko — быстро и точно.\nStart — 23 000 ֏ в месяц · первые 10 дней — бесплатно · работает с iiko\n\n👉 owlo.work/?utm_source=facebook&utm_medium=reel\n#owlo #iiko #накладные #ресторан",
+      "status": "approved",
+      "qc": "Run A 02.01: real app screens from owlo-demo-ru (RU-only patches by template match: green bar, «Проверьте строку», toast «Черновик в iiko», upload sub-line, dupe/write-off/correcting sub-lines, «Ноябрь»→«Декабрь», «пример»; price slide 53–62 s not used), hook 1.8 s, end card; prices/10 days/no VAT/utm/language checked; frames viewed"
+    },
+    {
+      "id": "w55-r5-close",
+      "type": "reel",
+      "slot": "2027-01-07T19:00+04:00",
+      "file": "w55-r5-close.mp4",
+      "cover": "w55-r5-close-cover.jpg",
+      "platforms": [
+        "instagram",
+        "facebook"
+      ],
+      "caption_ig": "Январь. А декабрь ещё не закрыт? 🧾\nВ пакете Business Owlo сверяет накладные месяца со списком из налоговой: чего не хватает в iiko — отмечено.\nКорректировочные накладные учтены: исходный документ исправлен.\nБухгалтер проверяет и подтверждает.\n\nНакладные в iiko — быстро и точно.\nBusiness — 59 000 ֏ в месяц · первые 10 дней — бесплатно · работает с iiko\n\n👉 owlo.work/?utm_source=instagram&utm_medium=reel\n#owlo #iiko #накладные #ресторан",
+      "caption_fb": "Январь. А декабрь ещё не закрыт? 🧾\nВ пакете Business Owlo сверяет накладные месяца со списком из налоговой: чего не хватает в iiko — отмечено.\nКорректировочные накладные учтены: исходный документ исправлен.\nБухгалтер проверяет и подтверждает.\n\nНакладные в iiko — быстро и точно.\nBusiness — 59 000 ֏ в месяц · первые 10 дней — бесплатно · работает с iiko\n\n👉 owlo.work/?utm_source=facebook&utm_medium=reel\n#owlo #iiko #накладные #ресторан",
+      "status": "approved",
+      "qc": "Run A 02.01: real app screens from owlo-demo-ru (RU-only patches by template match: green bar, «Проверьте строку», toast «Черновик в iiko», upload sub-line, dupe/write-off/correcting sub-lines, «Ноябрь»→«Декабрь», «пример»; price slide 53–62 s not used), hook 1.8 s, end card; prices/10 days/no VAT/utm/language checked; frames viewed"
+    },
+    {
+      "id": "w55-li-close",
+      "type": "image",
+      "slot": "2027-01-08T11:00+04:00",
+      "file": "w55-li-close-en.jpg",
+      "file_li": "w55-li-close-en.jpg",
+      "platforms": [
+        "linkedin"
+      ],
+      "caption_li": "Closing December in January? Four checks before the books are final:\n\n1. Every invoice from the tax e-invoice list is in iiko.\n2. Nothing is in iiko twice.\n3. Correcting invoices have reduced the original entry.\n4. Totals match, supplier by supplier.\n\nIn the Business plan, Owlo checks the month against the tax e-invoice list, flags what is missing and takes correcting invoices into account. Your accountant checks and confirms.\n\nEvery line, checked. Invoices in iiko — fast and accurate.\nBusiness — 59,000 AMD per month · first 10 days free · works with iiko\n👉 owlo.work/?utm_source=linkedin\n#restaurants #iiko #accounting #hospitality",
+      "status": "approved",
+      "qc": "Run A 02.01: image viewed; EN only; prices checked; no iiko logo/partner/client name"
+    },
+    {
+      "id": "w55-r6-transfer",
+      "type": "reel",
+      "slot": "2027-01-08T19:00+04:00",
+      "file": "w55-r6-transfer.mp4",
+      "cover": "w55-r6-transfer-cover.jpg",
+      "platforms": [
+        "instagram",
+        "facebook"
+      ],
+      "caption_ig": "Кухня → бар: лимон 3 кг. Перемещение — тоже вручную? 🍋\nВ пакете Pro Owlo готовит в iiko не только приходные накладные, но и списания и перемещения — по фото.\nБухгалтер проверяет и подтверждает.\n\nНакладные в iiko — быстро и точно.\nPro — 34 000 ֏ в месяц · первые 10 дней — бесплатно · работает с iiko\n\n👉 owlo.work/?utm_source=instagram&utm_medium=reel\n#owlo #iiko #накладные #ресторан",
+      "caption_fb": "Кухня → бар: лимон 3 кг. Перемещение — тоже вручную? 🍋\nВ пакете Pro Owlo готовит в iiko не только приходные накладные, но и списания и перемещения — по фото.\nБухгалтер проверяет и подтверждает.\n\nНакладные в iiko — быстро и точно.\nPro — 34 000 ֏ в месяц · первые 10 дней — бесплатно · работает с iiko\n\n👉 owlo.work/?utm_source=facebook&utm_medium=reel\n#owlo #iiko #накладные #ресторан",
+      "status": "approved",
+      "qc": "Run A 02.01: real app screens from owlo-demo-ru (RU-only patches by template match: green bar, «Проверьте строку», toast «Черновик в iiko», upload sub-line, dupe/write-off/correcting sub-lines, «Ноябрь»→«Декабрь», «пример»; price slide 53–62 s not used), hook 1.8 s, end card; prices/10 days/no VAT/utm/language checked; frames viewed"
+    },
+    {
+      "id": "w55-c2-signs",
+      "type": "carousel",
+      "slot": "2027-01-09T11:00+04:00",
+      "file": "w55-c2-signs-1.jpg",
+      "files": [
+        "w55-c2-signs-1.jpg",
+        "w55-c2-signs-2.jpg",
+        "w55-c2-signs-3.jpg",
+        "w55-c2-signs-4.jpg",
+        "w55-c2-signs-5.jpg",
+        "w55-c2-signs-6.jpg",
+        "w55-c2-signs-7.jpg"
+      ],
+      "platforms": [
+        "instagram",
+        "facebook"
+      ],
+      "caption_ig": "5 признаков: накладные пора автоматизировать 📌 Сохраните.\n\n1. Накладные ждут в папке — товар уже на кухне, а в iiko его нет.\n2. Одну накладную внесли дважды — двойной приход и неверные остатки.\n3. Кг вместо штук — одна неверная строка, и фудкост неверный.\n4. Никто не знает, что подорожало — цены растут, маржа тает.\n5. Конец месяца — аврал: сверка с налоговой вручную, строка за строкой.\n\nOwlo заполняет накладную в iiko: товары, количество, цены. Дубли и сомнительные строки отмечены. Бухгалтер только проверяет и подтверждает.\n\nНакладные в iiko — быстро и точно.\nStart — 23 000 ֏ в месяц · первые 10 дней — бесплатно · работает с iiko\n\n👉 owlo.work/?utm_source=instagram\n#owlo #iiko #накладные #ресторан",
+      "caption_fb": "5 признаков: накладные пора автоматизировать 📌 Сохраните.\n\n1. Накладные ждут в папке — товар уже на кухне, а в iiko его нет.\n2. Одну накладную внесли дважды — двойной приход и неверные остатки.\n3. Кг вместо штук — одна неверная строка, и фудкост неверный.\n4. Никто не знает, что подорожало — цены растут, маржа тает.\n5. Конец месяца — аврал: сверка с налоговой вручную, строка за строкой.\n\nOwlo заполняет накладную в iiko: товары, количество, цены. Дубли и сомнительные строки отмечены. Бухгалтер только проверяет и подтверждает.\n\nНакладные в iiko — быстро и точно.\nStart — 23 000 ֏ в месяц · первые 10 дней — бесплатно · работает с iiko\n\n👉 owlo.work/?utm_source=facebook\n#owlo #iiko #накладные #ресторан",
+      "fb_note": "Facebook: all slides as a multi-photo post",
+      "status": "approved",
+      "qc": "Run A 02.01: slides viewed; RU only; prices/no-VAT/10 days/utm checked; no iiko logo/partner/client name"
+    },
+    {
+      "id": "w55-r7-dup",
+      "type": "reel",
+      "slot": "2027-01-09T19:00+04:00",
+      "file": "w55-r7-dup.mp4",
+      "cover": "w55-r7-dup-cover.jpg",
+      "platforms": [
+        "instagram",
+        "facebook",
+        "telegram"
+      ],
+      "caption_ig": "Конец недели. Эту накладную уже вносили? 🔁\nЗагрузили ещё раз — Owlo сразу пишет: «Документ уже загружен».\nВ iiko накладная попадает один раз: товары, количество, цены.\nБухгалтер проверяет и подтверждает.\n\nНакладные в iiko — быстро и точно.\nStart — 23 000 ֏ в месяц · первые 10 дней — бесплатно · работает с iiko\n\n👉 owlo.work/?utm_source=instagram&utm_medium=reel\n#owlo #iiko #накладные #ресторан",
+      "caption_fb": "Конец недели. Эту накладную уже вносили? 🔁\nЗагрузили ещё раз — Owlo сразу пишет: «Документ уже загружен».\nВ iiko накладная попадает один раз: товары, количество, цены.\nБухгалтер проверяет и подтверждает.\n\nНакладные в iiko — быстро и точно.\nStart — 23 000 ֏ в месяц · первые 10 дней — бесплатно · работает с iiko\n\n👉 owlo.work/?utm_source=facebook&utm_medium=reel\n#owlo #iiko #накладные #ресторан",
+      "status": "approved",
+      "qc": "Run A 02.01: real app screens from owlo-demo-ru (RU-only patches by template match: green bar, «Проверьте строку», toast «Черновик в iiko», upload sub-line, dupe/write-off/correcting sub-lines, «Ноябрь»→«Декабрь», «пример»; price slide 53–62 s not used), hook 1.8 s, end card; prices/10 days/no VAT/utm/language checked; frames viewed",
+      "caption_tg": "Конец недели. Эту накладную уже вносили? 🔁\nЗагрузили ещё раз — Owlo сразу пишет: «Документ уже загружен».\nВ iiko накладная попадает один раз: товары, количество, цены.\nБухгалтер проверяет и подтверждает.\n\nНакладные в iiko — быстро и точно.\nStart — 23 000 ֏ в месяц · первые 10 дней — бесплатно · работает с iiko\n\n👉 owlo.work/?utm_source=telegram&utm_medium=reel"
+    }
+  ]
+}
